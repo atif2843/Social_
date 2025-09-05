@@ -1,0 +1,216 @@
+
+📊 YouTube Report Types:
+
+Video Performance Report
+
+Views, Watch Time, Likes, Dislikes
+
+Average View Duration
+
+Click-Through Rate (CTR) for Thumbnails
+
+Audience Retention Report
+
+Drop-off points
+
+Rewatch percentage
+
+Returning vs new viewers
+
+Engagement Report
+
+Comments, Shares
+
+Likes/Dislikes Ratio
+
+Traffic Source Report
+
+Browse, Suggested, External, Search, Playlist, etc.
+
+Subscriber Report
+
+Subscribers Gained/Lost per video
+
+Source of subscribers
+
+Device & Geo Report
+
+Device type (mobile, desktop, TV)
+
+Country/Region of viewers
+
+Monetization Report (if eligible)
+
+Estimated Revenue
+
+CPM, RPM
+
+Ad Types Performance
+
+🟣 Instagram Reports
+
+Focus: Visual content engagement, reach, followers, stories & reels.
+
+📊 Instagram Report Types:
+
+Post Performance Report
+
+Likes, Comments, Saves, Shares
+
+Reach & Impressions
+
+Engagement Rate
+
+Reels Report
+
+Plays, Watch Time, Reach
+
+Shares, Saves, Comments
+
+Stories Report
+
+Taps Forward/Back
+
+Exits & Replies
+
+Reach & Impressions
+
+IGTV (if applicable)
+
+Views, Watch Time
+
+Hashtag Performance Report
+
+Top performing hashtags
+
+Reach from hashtags
+
+Follower Analytics
+
+Follower Growth/Drop
+
+Demographics (location, age, gender)
+
+Active hours of followers
+
+Profile Interaction Report
+
+Profile Visits
+
+Website Clicks
+
+Button Clicks (Email, Call, Directions)
+
+🔵 Facebook Reports
+
+Focus: Page performance, post engagement, audience demographics, ads.
+
+📊 Facebook Report Types:
+
+Post Performance Report
+
+Likes, Comments, Shares, Reach
+
+Post Clicks (Link, Photo, Video)
+
+Video Insights Report
+
+3s, 10s views
+
+Average watch time
+
+Video retention graph
+
+Page Insights Report
+
+Page Views
+
+Page Likes/Follows
+
+Actions on Page (CTA buttons)
+
+Audience Demographics
+
+Age, Gender, Location
+
+Time of activity
+
+Engagement Breakdown
+
+Organic vs Paid reach
+
+Reaction Types (Like, Love, Haha, etc.)
+
+Ad Performance Report (if running ads)
+
+Impressions, Reach, Clicks
+
+CTR, CPC, Conversions
+
+Referral Traffic Report
+
+Website visits from FB page/posts
+
+🔷 LinkedIn Reports
+
+Focus: Professional content performance, engagement, audience job roles, company brand.
+
+📊 LinkedIn Report Types:
+
+Post Performance Report
+
+Impressions, Clicks, Likes, Shares, Comments
+
+Engagement Rate
+
+Follower Analytics
+
+Growth Over Time
+
+Job Titles, Industries, Locations of followers
+
+Seniority Level
+
+Content Engagement Trends
+
+Organic vs Paid engagement
+
+Best posting time analysis
+
+Video Post Report
+
+Views (2s, 30s)
+
+Completion rate
+
+Reactions & Comments
+
+Company Page Insights (for brands)
+
+Visitors by job title
+
+Button clicks (Visit Website, Contact, etc.)
+
+Competitor Benchmarking (LinkedIn Analytics)
+
+How your content compares to similar pages
+
+Employee Advocacy Report (if using)
+
+Employee shares, engagement via employees
+
+📈 Optional: Cross-Platform Reports for Comparison
+
+Create these for a high-level view:
+
+Cross-Platform Post Engagement Comparison
+(See which platform drives the most interaction per post)
+
+Platform Growth Trends
+(Follower/Subscribers growth side-by-side)
+
+Best Time to Post Report (aggregated across platforms)
+
+Top Performing Content by Platform
+
+Engagement Rate Comparison (normalized %)

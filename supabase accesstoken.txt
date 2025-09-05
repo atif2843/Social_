@@ -1,0 +1,32 @@
+Social_media = sbp_342df05fcdc970f6e469390074059a6761e68578
+Email AI = sbp_da6492ad71524e673c2b073f33a6512ab65bd619
+
+Auth0 recovery =4T2J9SS58T49AHBWMW8D45LR
+
+https://ddf3243b42ef.ngrok-free.app
+
+#facebook callback
+https://ddf3243b42ef.ngrok-free.app/instagram-callback
+https://ddf3243b42ef.ngrok-free.app/api/facebook/token
+
+#auth0 Callback
+https://ddf3243b42ef.ngrok-free.app/auth/callback
+
+#auth0 Logout
+https://ddf3243b42ef.ngrok-free.app/logged-out, https://ddf3243b42ef.ngrok-free.app
+
+#Linkedin Callback
+https://ddf3243b42ef.ngrok-free.app/api/linkedin/auth/callback
+
+NGROK
+ngrok http http://localhost:3000
+
+
+token
+AQX87qV0392lw0zn4JIkHgtXN5NPrV2yzM6rwf__S-0dKhZovPWFagn1UeBI8mibZNLjH8kGRl_hpM2gX9-k5vuCJDxzb8xx8ACc3L5yQM0Za2KAXfWN0uEM8GycEnU3W5LT1s112vOxYC0yg93n_IN-aWOOWR7X-LYJTnD078UsPG0D-fdfISWdN4zIBDV5i98JESGjCHvKCCzjgStRgewjfxn9ZXwTIzLAio4e_C2nWAegbb8bmQzmU4DATdYe0QEbtghY2KkHhv-cXa2XrJ_Tlak0I0nf1mpSs153-SciaUTFSJB1HaHHgLj9OEjJbcFDXHDs1s3JluDr928kXbYIQeb4eQ
+
+
+
+refresh
+AQVLjECIOVE_hwJO_Dtiq74sb_H7JqA7Tq8NeFjPtN-HhYEWVyUa-i4-8wU25LNJVScCSU2Ss_QjqiuP-GRESLreouyCNqAWnmUCR__VVXDr0i8P5jgxWB8ygDJ9C25tlEFStzuacxigdgfHc6k-xhyAVfD1Z6GJd27xEsuHgIP2jpIaLzTtDHW25Ne-mPK00dguxFVZhtWkx5TrrTzfnUBX6NJ5oUh7Rfc-m-IKTO1GTCoGFwBUrN-5Lj45t5moNrvdwMj75uhJqx1uFDavrO2qi9aZRl1lHXaU0j_Pt8VrKgu-jjQza3IwL6Aq0FOquykoXA7ZYhHEQYUHn_yvYMBP_IAxwQ
+

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Database Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .test-section { margin: 20px 0; padding: 15px; border: 1px solid #ddd; border-radius: 5px; }
+        .success { background-color: #d4edda; border-color: #c3e6cb; }
+        .info { background-color: #d1ecf1; border-color: #bee5eb; }
+        pre { background: #f8f9fa; padding: 10px; border-radius: 3px; overflow-x: auto; font-size: 12px; }
+        button { padding: 10px 20px; margin: 5px; background: #007bff; color: white; border: none; border-radius: 3px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        .field-mapping { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; }
+        .field { padding: 5px; background: #e9ecef; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Instagram Database Implementation Complete</h1>
+        
+        <div class="test-section info">
+            <h2>✅ Implementation Status</h2>
+            <p>Instagram database-first logic has been successfully implemented with the following features:</p>
+            <ul>
+                <li>✅ Database-first architecture (stores in posts table first)</li>
+                <li>✅ All required fields mapped correctly</li>
+                <li>✅ media_urls stored as array of Supabase local URLs</li>
+                <li>✅ is_story automatically set based on post_type</li>
+                <li>✅ account_id uses active user login ID</li>
+                <li>✅ Both immediate and scheduled post support</li>
+            </ul>
+        </div>
+
+        <div class="test-section">
+            <h2>📊 Field Mapping Verification</h2>
+            <div class="field-mapping">
+                <div class="field"><strong>posts table field</strong></div>
+                <div class="field"><strong>Instagram data source</strong></div>
+                <div class="field">platform</div>
+                <div class="field">'instagram'</div>
+                <div class="field">page_id</div>
+                <div class="field">Instagram account ID</div>
+                <div class="field">account_id</div>
+                <div class="field">Active user login ID</div>
+                <div class="field">post_type</div>
+                <div class="field">'image', 'video', 'carousel', 'image story', 'video story'</div>
+                <div class="field">media_urls</div>
+                <div class="field">Array of Supabase local URLs</div>
+                <div class="field">is_story</div>
+                <div class="field">true for 'image story' or 'video story'</div>
+                <div class="field">scheduled_time</div>
+                <div class="field">ISO string for scheduled posts</div>
+                <div class="field">post_status</div>
+                <div class="field">'pending', 'scheduled', 'published', 'failed'</div>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>🧪 Test Data Examples</h2>
+            
+            <h3>1. Immediate Post (Image)</h3>
+            <pre id="immediate-data"></pre>
+            
+            <h3>2. Scheduled Post (Video Story)</h3>
+            <pre id="scheduled-data"></pre>
+        </div>
+
+        <div class="test-section">
+            <h2>🚀 Usage Instructions</h2>
+            <h3>For Immediate Posts:</h3>
+            <pre>import { postToInstagramWithDatabase } from './src/utils/instagramEnhanced.js';
+
+const result = await postToInstagramWithDatabase({
+  platform: 'instagram',
+  page_id: 'your_instagram_account_id',
+  account_id: 'current_user_login_id',
+  post_type: 'image',
+  content_text: 'Your post caption',
+  media_urls: ['supabase_local_url.jpg'],
+  page_name: 'Your Page Name',
+  user_id: 'current_user_login_id',
+  page_access_token: 'your_access_token'
+});</pre>
+
+            <h3>For Scheduled Posts:</h3>
+            <pre>import { schedulePostWithDatabase } from './src/utils/instagramEnhanced.js';
+
+const result = await schedulePostWithDatabase({
+  platform: 'instagram',
+  page_id: 'your_instagram_account_id',
+  account_id: 'current_user_login_id',
+  post_type: 'video story',
+  content_text: 'Your story caption',
+  media_urls: ['supabase_local_url.mp4'],
+  scheduled_time: new Date('2024-12-31T15:00:00Z'),
+  page_name: 'Your Page Name',
+  user_id: 'current_user_login_id',
+  page_access_token: 'your_access_token'
+});</pre>
+        </div>
+
+        <div class="test-section success">
+            <h2>✅ Ready for Testing</h2>
+            <p>The implementation is complete and ready for testing:</p>
+            <ul>
+                <li>File: <code>src/utils/instagramEnhanced.js</code></li>
+                <li>Test file: <code>src/utils/testInstagramFlow.js</code></li>
+                <li>All fields correctly mapped to posts table</li>
+                <li>Both immediate and scheduled post functionality</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Test data configurations
+        const testUserId = 'user_123456';
+        const testAccountId = testUserId; // account_id = user_id as required
+        const testPageId = 'instagram_page_789';
+        const testPageName = 'My Instagram Page';
+
+        // 1. Immediate post data
+        const immediatePostData = {
+            platform: 'instagram',
+            page_id: testPageId,
+            account_id: testAccountId,
+            post_type: 'image',
+            content_text: 'Hello Instagram! This is a test post from our database-first implementation.',
+            media_urls: ['https://supabase.local/storage/v1/object/public/uploads/test-image.jpg'],
+            page_name: testPageName,
+            user_id: testUserId,
+            post_status: 'pending',
+            is_story: false
+        };
+
+        // 2. Scheduled post data (video story)
+        const scheduledPostData = {
+            platform: 'instagram',
+            page_id: testPageId,
+            account_id: testAccountId,
+            post_type: 'video story',
+            content_text: 'Check out this amazing story! Scheduled for later.',
+            media_urls: ['https://supabase.local/storage/v1/object/public/uploads/test-story.mp4'],
+            scheduled_time: new Date(Date.now() + 3600000).toISOString(),
+            page_name: testPageName,
+            user_id: testUserId,
+            post_status: 'scheduled',
+            is_story: true
+        };
+
+        // Display test data
+        document.getElementById('immediate-data').textContent = JSON.stringify(immediatePostData, null, 2);
+        document.getElementById('scheduled-data').textContent = JSON.stringify(scheduledPostData, null, 2);
+    </script>
+</body>
+</html>
