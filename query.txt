@@ -1,0 +1,9 @@
+🚀 Starting delete process for post: {post_id: '029d6bf6-1fed-4c87-b23e-397284601050', platform: 'linkedin', user_id: 'google-oauth2|100236374495318589660'}
+PostDetailsTab.js:87 🔍 Fetching LinkedIn access token from database...
+PostDetailsTab.js:98 ✅ Found LinkedIn access token from linkedin_pages
+PostDetailsTab.js:145 🔗 Platform delete URL: https://api.linkedin.com/v2/ugcPosts/urn%3Ali%3Ashare%3A7371597234917851137
+PostDetailsTab.js:160 📡 Making DELETE request to linkedin...
+PostDetailsTab.js:161 📋 Request URL: https://api.linkedin.com/v2/ugcPosts/urn%3Ali%3Ashare%3A7371597234917851137
+PostDetailsTab.js:162 📋 Request headers: {Authorization: 'Bearer AQU0BUq2NZHNSZ9CPbvkCLZpOWb3kzdKcdr6uT1eQC3…esh3B9O7Tsd0vq2facnwE2ZXDhY-WXlsCZIv-OfZOPM-Aik_w', Content-Type: 'application/json', LinkedIn-Version: '202411', X-Restli-Method: 'DELETE', X-Restli-Protocol-Version: '2.0.0'}
+Access to fetch at 'https://api.linkedin.com/v2/ugcPosts/urn%3Ali%3Ashare%3A7371597234917851137' from origin 'http://localhost:3000' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.Understand this error
+PostDetailsTab.js:166  DELETE https://api.linkedin.com/v2/ugcPosts/urn%3Ali%3Ashare%3A7371597234917851137 net::ERR_FAILED
